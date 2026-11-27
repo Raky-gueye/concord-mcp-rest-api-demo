@@ -1,0 +1,14 @@
+﻿node_modules/
+.concord/
+.mcp.json
+.env
+.env.*
+!.env.example
+coverage/
+.agents/
+.codex/
+.cursor/
+.github/
+.kiro/
+AGENTS.md
+CLAUDE.md
